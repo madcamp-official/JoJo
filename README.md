@@ -1,5 +1,9 @@
 # Nuance — 외국어 콘텐츠 소비 보조 프로그램
 
+## Demo Video
+
+[Watch the Nuance demo](https://youtu.be/S8qiYR_Y0S4)
+
 > 화면 위 어떤 외국어 텍스트든 클릭 한 번으로, 그 맥락에 맞는 발음·뜻·뉘앙스를 즉시 알려주는 데스크톱 오버레이 도구.
 
 몰입캠프 26s-w4-c3-07 팀 JoJo 프로젝트 repository.
